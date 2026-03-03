@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Lesson 2</title>
+    <style>
+        body { font-family: sans-serif; padding: 30px; background: #f4f4f9; }
+        .container { display: flex; gap: 50px; }
+
+        .task-list { list-style: none; padding: 0; width: 300px; }
+        .task-item {
+            background: white; margin-bottom: 10px; padding: 10px;
+            border-radius: 5px; display: flex; justify-content: space-between;
+            align-items: center;
+        }
+        .task-item.completed { text-decoration: line-through; opacity: 0.6; }
+
+        .delete-btn {
+            background: #ff4d4d; color: white; border: none;
+            padding: 5px 10px; border-radius: 3px; cursor: pointer;
+        }
+
+        .grid { display: grid; grid-template-columns: repeat(4, 50px); gap: 5px; }
+        .box { width: 50px; height: 50px; background: #ddd; cursor: pointer; }
+        .box.active { background: #4caf50; }
+    </style>
+</head>
+<body>
+
+<h2>Список задач</h2>
+
+<input id="task-input" placeholder="Введите задачу">
+<button id="add-task-btn">Добавить</button>
+
+<p>Живой ввод: <span id="live-preview"></span></p>
+
+<input id="search-input" placeholder="Поиск">
+
+<p>Всего задач: <span id="task-counter">0</span></p>
+
+<ul id="task-parent" class="task-list">
+    <li class="task-item"><span class="task-text">Выучить слова</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Сделать ДЗ</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Почитать книгу</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Приготовить ужин</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Убраться в комнате</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Сделать тренировку</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Посмотреть сериал</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Дорисовать картину</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Помочь сестре</span><button class="delete-btn">Удалить</button></li>
+    <li class="task-item"><span class="task-text">Выкинуть мусор</span><button class="delete-btn">Удалить</button></li>
+</ul>
+
+<h2>Сетка</h2>
+<div id="grid-container" class="grid">
+    <div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+    <div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
